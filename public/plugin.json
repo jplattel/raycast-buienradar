@@ -1,0 +1,18 @@
+{
+  "name": "buienradar",
+  "title": "Buienradar Rain Radar",
+  "description": "Shows recent Buienradar radar images",
+  "categories": ["Utilities"],
+  "license": {
+    "name": "MIT",
+    "url": "https://opensource.org/licenses/MIT"
+  },
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "text",
+      "title": "API Key (Optional)",
+      "description": "Your Buienradar API key"
+    }
+  ]
+}
